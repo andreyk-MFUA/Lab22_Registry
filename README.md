@@ -1,1 +1,0 @@
-# Lab22_Registry
